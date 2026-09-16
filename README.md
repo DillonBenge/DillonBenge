@@ -40,7 +40,7 @@
 | Project | Description | Tech |
 |--------|------------|------|
 | 📊 **Music Festival Website** | Designed and developed an interactive website for a conceptual music festival featuring dynamic animations, client-side form validation, and integrated email subscription forms. (Grade: 88%) | HTML, CSS, JavaScript |
-| 🌐 **Software Engineering** | Authored full system design and architectural documentation for a student budgeting app, including comprehensive project plans, technical requirements, and UML use case diagrams. | Microsoft Office, Git, UML|
+| 🛡️ **Network Intrusion Detection Tool** | Developed a Python-based network security tool for analysing PCAP traffic and detecting potential SYN port scans, brute-force attempts, and DNS anomalies. | Python, Scapy, pytest |
 | 🤖 **Insurance Policy Calculator** | Built an end-to-end Java application for managing insurance profiles, policies, and claims, complete with an interactive front-end menu interface. | Java |
 
 📌 *More projects available in my repositories!*
