@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Dillon </h1>
-<h3 align="center">🌙 Passionate about cybersecurity | 🎓 Student | 💻 Creator</h3>
+<h3 align="center">🌙 Passionate about cybersecurity and IT | 🎓 Student | 💻 Creator</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=435&lines=Welcome+to+my+GitHub!;I+love+building+cool+projects;Always+learning+new+things" />
@@ -35,7 +35,7 @@
 
 ---
 
-### 🎓 University Projects
+### 🎓 Projects
 
 | Project | Description | Tech |
 |--------|------------|------|
