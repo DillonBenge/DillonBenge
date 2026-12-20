@@ -12,7 +12,7 @@
 - 🌱 Currently learning **Japanese**
 - 🔭 Working on **Cybersecurity projects**
 - 💬 Ask me about **My Language and programming skills**
-- 🎈 Fun fact: I'm the **Co-Founder** of a **Tech Solutions Company**
+- 🎈 Fun fact: I'm currently working on a GameDev project!
 
 ---
 
